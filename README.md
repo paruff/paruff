@@ -6,21 +6,45 @@ run on a laptop, does one job, and states what it doesn't do yet.
 
 ### The uFawkes suite
 
+The suite lives in the [uFawkes](https://github.com/uFawkes) organization.
 Every repo below is generated from **uFawkesAI** and develops inside its
 devcontainer, `ghcr.io/paruff/fawkes-space`.
 
 | Repo | What it is | Where it is |
 |---|---|---|
-| [🤖 uFawkesAI](https://github.com/paruff/uFawkesAI) | Template for AI-native development: one config for Claude Code, OpenCode, Codex and Gemini CLI; an `intent → spec → plan` chain checked in CI; agent evals that gate merges; and the shared devcontainer image | `v2.0.0` in release candidate |
-| [📊 uFawkesObs](https://github.com/paruff/uFawkesObs) | Docker Compose observability stack: OpenTelemetry, Prometheus, Loki, Tempo, Grafana. Computes delivery (DORA) metrics from pipeline events | `v0.2.0`, heading to `v1.0.0` |
-| [🔧 uFawkesPipe](https://github.com/paruff/uFawkesPipe) | Woodpecker CI pipeline contract with security scanning, for any language | `v1.7` beta, heading to `v2.0.0` |
-| [🛠️ uFawkesDevX](https://github.com/paruff/uFawkesDevX) | Developer portal and golden-path templates | Pre-release, heading to `v0.1.0` |
-| [🥋 uFawkesDojo](https://github.com/paruff/uFawkesDojo) | Belt-level platform engineering curriculum; each lab is built on a released stack | `0.1.0-alpha` |
-| [🦅 fawkes](https://github.com/paruff/fawkes) | Kubernetes internal delivery platform (Tekton, Argo CD, Grafana) for teams that outgrow Compose | Pre-alpha, heading to Tracer Bullet Alpha |
+| [🤖 uFawkesAI](https://github.com/uFawkes/uFawkesAI) | Template for AI-native development that implements the six stages of Anthropic's AI-Native SDLC Playbook: one config for Claude Code, OpenCode, Codex and Gemini CLI; an `intent → spec → plan` chain checked in CI; agent evals that gate merges; and the shared devcontainer image | `v3.2.0` |
+| [📊 uFawkesObs](https://github.com/uFawkes/uFawkesObs) | Docker Compose observability stack: OpenTelemetry, Prometheus, Loki, Tempo, Alertmanager, Alloy and Grafana, started with `make up`. It is the telemetry base that delivery (DORA) measurement is built on | `v1.1.0` |
+| [🔧 uFawkesPipe](https://github.com/uFawkes/uFawkesPipe) | Woodpecker CI pipeline contract for any language: Cloud Native Buildpacks builds, SonarQube, Trivy and Gitleaks scans, DefectDojo, and the security plane merged in from uFawkesSec | `v3.1.1` |
+| [🛠️ uFawkesDevX](https://github.com/uFawkes/uFawkesDevX) | Developer experience plane: Coder workspaces, a Backstage catalog, the Score workload service and Cookiecutter golden-path templates | `v1.4.0` |
+| [🥋 uFawkesDojo](https://github.com/uFawkes/uFawkesDojo) | Belt-level platform engineering curriculum, White to Black belt; each lab is built on a released stack. Live at [dojo.ufawkes.dev](https://dojo.ufawkes.dev) | `0.2.0` |
+| [🦅 fawkes](https://github.com/uFawkes/fawkes) | Kubernetes internal delivery platform (Tekton, Argo CD, Grafana) for teams that outgrow Compose | Alpha since 2026-12-08, heading to Beta |
+
+The organization also holds the golden-path example services
+([Python](https://github.com/uFawkes/python-fawkes-path),
+[Java](https://github.com/uFawkes/java-fawkes-path) and
+[Node.js](https://github.com/uFawkes/nodejs-fawkes-path)) with their GitOps
+repos, and [prei](https://github.com/uFawkes/prei), analytics for screening,
+underwriting and tracking buy-and-hold rental properties with public data.
 
 [ufawkes.dev](https://ufawkes.dev) has a page for each stack, the
 [compatibility matrix](https://ufawkes.dev/compatibility/) of which versions
 were tested together, and a live [release status](https://ufawkes.dev/status/).
+
+### Other projects
+
+- [learn-languages](https://github.com/paruff/learn-languages): a CEFR-aligned,
+  offline-capable platform for learning European Portuguese, with SM-2 spaced
+  repetition.
+- [integral-education](https://github.com/paruff/integral-education): a
+  mastery-based AQAL learning platform, 68 modules across all quadrants,
+  levels, lines, states and types.
+- [risk-parity-compass](https://github.com/paruff/risk-parity-compass): a risk
+  parity rebalancing and retirement drawdown planner that runs in your
+  browser. Educational, not financial advice.
+- [Media-Refinery](https://github.com/paruff/Media-Refinery): a self-hosted
+  media normalizer that converts music, audiobooks, movies, TV and ebooks to
+  one verified format per type and publishes to Plex, Jellyfin,
+  Audiobookshelf and Calibre.
 
 ### How I work
 
